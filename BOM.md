@@ -1,4 +1,4 @@
-Prices are in USD unless mentioned otherwise.
+Prices are in USD unless mentioned otherwise. Shipping is calculated for me in Russia, it will probably be different for you.
 | Type          | Value          | Package                                              | Per half | Price | Shipping | In pack | Link                                                                                                                                         |
 | ------------- | -------------- | ---------------------------------------------------- | ----------------- | ----- | -------- | ------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
 | Capacitor     | 10pF           | C\_0603\_1608Metric                                  | 2                 | 0,27  |          | 50      | [Link](https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_Samsung-Electro-Mechanics-CL10C100JB8NNNC_C1634.html)  |
